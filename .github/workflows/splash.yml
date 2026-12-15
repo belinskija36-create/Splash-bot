@@ -26,7 +26,7 @@ jobs:
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
-        run: python Splash_bot.py
+        run: python *.py
 
       - name: Save seen.json
         run: |
