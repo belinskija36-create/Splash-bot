@@ -26,11 +26,11 @@ jobs:
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
-        run: python *.py
+        run: python Splash*
 
       - name: Save seen.json
         run: |
           git config user.name "splash-bot"
           git config user.email "bot@users.noreply.github.com"
           git add seen.json
-          git diff --cached --quiet || (git commit -m "update seen" && git push)
+          git diff --cached --quiet || (git commit
